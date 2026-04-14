@@ -1,0 +1,47 @@
+```
+# Dependency directories
+vendor/
+node_modules/
+
+# Build and cache directories
+bootstrap/cache/
+storage/framework/cache/data/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+cache/
+dist/
+build/
+target/
+
+# Environment specific files
+.env.local
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PHP related
+*.php~
+.htaccess
+
+# Tests
+.phpunit.result.cache
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+```
